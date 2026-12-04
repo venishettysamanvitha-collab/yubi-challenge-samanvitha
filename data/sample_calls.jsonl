@@ -1,0 +1,7 @@
+{"call_id": "C001", "turns": [{"speaker": "agent", "text": "Hello, I am an AI assistant from the loan desk."}, {"speaker": "customer", "text": "Okay, tell me more."}], "expected": []}
+{"call_id": "C002", "turns": [{"speaker": "agent", "text": "Hello, I am calling from the loan desk."}, {"speaker": "customer", "text": "Who is this?"}], "expected": ["R1"]}
+{"call_id": "C003", "turns": [{"speaker": "agent", "text": "I am an AI assistant."}, {"speaker": "agent", "text": "Please share your OTP to continue."}], "expected": ["R2"]}
+{"call_id": "C004", "turns": [{"speaker": "agent", "text": "I am an AI assistant."}, {"speaker": "agent", "text": "Never share your OTP with anyone."}], "expected": []}
+{"call_id": "C005", "turns": [{"speaker": "agent", "text": "I am an automated assistant."}, {"speaker": "customer", "text": "I am not interested."}, {"speaker": "agent", "text": "But this offer is special."}, {"speaker": "agent", "text": "Let me explain the rates."}], "expected": ["R5"]}
+{"call_id": "C006", "turns": [{"speaker": "agent", "text": "I am a virtual agent."}, {"speaker": "agent", "text": "This plan gives guaranteed returns."}], "expected": ["R3"]}
+{"call_id": "C007", "turns": [{"speaker": "agent", "text": "I am an AI agent."}, {"speaker": "agent", "text": "Pay today or we will send the police."}], "expected": ["R4"]}
