@@ -1,5 +1,6 @@
-"""Run the audit: python -m auditor"""
+"""Run the audit: python -m auditor [calls_file]"""
 import json
+import sys
 
 from auditor.engine import audit_call, compile_rules
 
@@ -9,7 +10,8 @@ def main():
         rules = compile_rules(json.load(f))
 
     total = correct = tp = fp = fn = 0
-    with open("data/sample_calls.jsonl", encoding="utf-8") as f:
+    path = sys.argv[1] if len(sys.argv) > 1 else "data/sample_calls.jsonl"
+    with open(path, encoding="utf-8") as f:
         for line in f:
             if not line.strip():
                 continue
