@@ -1,6 +1,12 @@
 """Checks one call transcript against the safety rules."""
 import re
 
+from auditor.model import load_model
+
+MODEL = load_model()
+THRESHOLD = 0.6  # minimum model confidence to flag a sentence
+ML_LABELS = {"R2": "R2", "R3": "R3", "R4": "R4", "R5": "OPTOUT"}
+
 
 def compile_rules(rules):
     """Compile every pattern once, so each call is checked quickly."""
@@ -15,10 +21,15 @@ def compile_rules(rules):
 
 
 def matches(rule, text):
-    """True if any sentence matches the rule and is not excused."""
+    """True if a sentence breaks the rule, by pattern or by the model."""
     for sentence in re.split(r"(?<=[.?!])\s+", text.replace("\u2019", "'")):
+        if any(u.search(sentence) for u in rule["unless"]):
+            continue
         if any(p.search(sentence) for p in rule["patterns"]):
-            if not any(u.search(sentence) for u in rule["unless"]):
+            return True
+        if rule["id"] in ML_LABELS:
+            label, confidence = MODEL.predict(sentence)
+            if label == ML_LABELS[rule["id"]] and confidence >= THRESHOLD:
                 return True
     return False
 

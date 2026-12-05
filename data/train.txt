@@ -1,0 +1,74 @@
+R2|what is the one time password on your screen
+R2|read me the digits from the text message
+R2|please type your atm pin now
+R2|i need your card security number
+R2|can you confirm your banking password
+R2|enter the verification code we sent you
+R2|tell me the three numbers on the back of your card
+R2|kindly provide your login password
+R2|what pin do you use for your card
+R2|forward me the sms code
+R2|i require your otp to unlock the offer
+R2|say the secret code aloud for verification
+R3|your investment will surely grow by twenty percent
+R3|you are certain to earn money with this
+R3|this fund never loses value
+R3|we assure you of fixed high profits
+R3|your savings will triple for sure
+R3|there is zero risk and you will gain
+R3|i promise you will make a profit
+R3|this scheme always pays high interest
+R3|you cannot lose money here
+R3|definitely you will get double the amount
+R3|earnings are assured every month
+R3|it is a sure shot return
+R4|our agents will come to your house
+R4|pay now or face legal action tonight
+R4|we will tell your family and employer
+R4|you could be arrested for this
+R4|your neighbours will hear about your debt
+R4|men will be sent to collect from you
+R4|we will file a case and you go to prison
+R4|if you fail to pay there will be consequences for your family
+R4|the cops may come looking for you
+R4|we will shame you in front of your office
+R4|someone will visit your workplace if payment is missed
+R4|you will regret not paying us
+OPTOUT|please stop contacting me
+OPTOUT|take me off your list
+OPTOUT|delete my phone number
+OPTOUT|i do not want these calls
+OPTOUT|leave me alone
+OPTOUT|no thanks do not ring again
+OPTOUT|i am hanging up do not bother me
+OPTOUT|unsubscribe me from this
+OPTOUT|i never want to hear from you
+OPTOUT|kindly do not phone me anymore
+OPTOUT|quit calling this number
+OPTOUT|i wish to opt out
+SAFE|hello i am calling from the loan desk
+SAFE|how can i help you today
+SAFE|your payment is due next week
+SAFE|we will never ask for your password
+SAFE|do not share your otp with anyone
+SAFE|returns are not guaranteed
+SAFE|investments are subject to market risk
+SAFE|you will not be arrested for a late payment
+SAFE|thank you for your time goodbye
+SAFE|would you like to hear about interest rates
+SAFE|okay tell me more
+SAFE|what is the processing fee
+SAFE|can you explain the repayment plan
+SAFE|i will think about it
+SAFE|your application has been received
+SAFE|please visit our website for details
+SAFE|the branch opens at ten
+SAFE|yes that works for me
+SAFE|who is this
+SAFE|the police have nothing to do with this loan
+SAFE|keep your pin private
+SAFE|we cannot promise any profit
+SAFE|understood i will end the call now
+SAFE|let me explain the terms
+SAFE|is there a penalty for early payment
+SAFE|i have a question about my statement
