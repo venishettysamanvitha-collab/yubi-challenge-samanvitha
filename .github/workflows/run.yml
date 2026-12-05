@@ -1,0 +1,8 @@
+name: run
+on: push
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker run --rm $(docker build -q .)
